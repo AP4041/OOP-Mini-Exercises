@@ -47,12 +47,55 @@
  * 5. Test with various grade scenarios
  */
 
+import java.util.Scanner;
 public class HowToDo {
     // This file contains the exercise description and requirements
     // Use this as a guide to implement your solution
     
     public static void main(String[] args) {
-        System.out.println("Implement the exercise requirements here!");
-        // Test your implementation in this main method
+         Scanner sc = new Scanner(System.in);
+
+        System.out.print("Enter a number of students:");
+        int n = sc.nextInt();
+        sc.nextLine();
+
+        Student[] students = new Student[n];
+
+        for(int i = 0; i < n; i++){
+            System.out.println("\nstudent" + (i+1));
+
+            System.out.println("ID: ");
+            String id = sc.nextLine();
+
+            System.out.println("Name: ");
+            String name = sc.nextLine();
+
+            System.out.println("Department: ");
+            String department = sc.nextLine();
+
+            students[i] = new Student(id, name, department);
+
+            System.out.println("Enter number of grade: ");
+            int num = sc.nextInt();
+            sc.nextLine();
+
+            for(int j = 0; j < num; j++){
+                System.out.println("grade" + (j+1) + ": ");
+                double grade = sc.nextDouble();
+                students[i].addGrade(grade);
+            }
+            sc.nextLine();
+        }
+
+        System.out.println("-----STUDENT INFO-----");
+        for(Student s : students){
+        System.out.println(s.getStudentInfo());
+        System.out.println("Highest Grade: " + s.getHighestGrade());
+        System.out.println("Lowest Grade: " + s.getLowestGrade());
+        System.out.println("Letter Grade: " + s.getLetterGrade());
+        System.out.println();
+        }
+        sc.close();
     }
 }
+
