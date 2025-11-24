@@ -43,13 +43,15 @@
  * 3. Implement duration calculations
  * 4. Add search functionality
  */
+ 
+
+import java.util.ArrayList;
+import java.util.Scanner;
+import src.main.java.com.example.Song;
+import src.main.java.com.example.PlayList;
+
 
 public class HowToDo {
-    // This file contains the exercise description and requirements
-    // Use this as a guide to implement your solution
-    
-    public static void main(String[] args) {
-        System.out.println("Implement the exercise requirements here!");
-        // Test your implementation in this main method
+   
     }
-}
+
